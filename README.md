@@ -1,6 +1,6 @@
 **I write fast numerical code for physics problems: C++ on GPUs and clusters, Python for the data analysis.**
 
-Physics MSc student in Italy, focused on data science and high-performance computing. For my thesis project I worked on quantum many-body simulations of nuclear matter, in a C++/Fortran/Python codebase running on a SLURM cluster.
+Physics MSc student in Italy, focused on data science and high-performance computing. For my bachelor's thesis I worked on quantum many-body simulations of nuclear matter, in a private C++/Fortran/Python codebase running on a SLURM cluster.
 
 **Open to internships for summer 2027** in scientific computing, HPC and data science → [mattia.ballico@gmail.com](mailto:mattia.ballico@gmail.com)
 
