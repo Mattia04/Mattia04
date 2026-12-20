@@ -24,8 +24,8 @@ Header-only AVL map built on concepts and ranges, benchmarked up to 268 million 
 ## Tools I work with
 
 <table>
-  <tr><th align="left">Languages</th><td>C++, Python, Fortran</td></tr>
+  <tr><th align="left">Languages</th><td>C++, Python</td></tr>
   <tr><th align="left">Parallel and HPC</th><td>MPI, OpenMP, OpenCL, SLURM</td></tr>
-  <tr><th align="left">Data and ML</th><td>NumPy, SciPy, pandas, scikit-learn, TensorFlow/Keras</td></tr>
-  <tr><th align="left">Engineering</th><td>CMake, Git, pytest, Doxygen, LaTeX</td></tr>
+  <tr><th align="left">Data and ML</th><td>NumPy, SciPy, pandas, matplotlib, seaborn, scikit-learn, TensorFlow/Keras</td></tr>
+  <tr><th align="left">Engineering</th><td>CMake, uv, Git, doctest, pytest, Doxygen, LaTeX</td></tr>
 </table>
